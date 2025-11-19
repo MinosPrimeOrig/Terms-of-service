@@ -1,0 +1,74 @@
+# Privacy Policy for Minos_City Discord Bot
+
+## 1. Information We Collect
+
+### 1.1 Discord Data
+- User IDs and usernames
+- Server IDs and channel IDs
+- Message content for command processing
+
+### 1.2 Minecraft Data
+- Player UUIDs and usernames
+- Crafting attempt records
+- Item names and identifiers
+- Administrative action logs
+
+## 2. How We Use Information
+
+### 2.1 Service Provision
+- To provide crafting moderation features
+- To send notifications and alerts
+- To maintain blacklist functionality
+- To generate usage statistics
+
+### 2.2 Data Storage
+- Data is stored locally on secured servers
+- Logs are retained for 30 days maximum
+- User data is deleted upon bot removal
+
+## 3. Data Sharing and Disclosure
+
+We do NOT:
+- Sell or rent user data to third parties
+- Share personal information with advertisers
+- Use data for machine learning training
+
+We may disclose data only when:
+- Required by law enforcement
+- Necessary to protect our rights
+- Directed by Discord's legal requirements
+
+## 4. Data Security
+
+We implement:
+- Secure server infrastructure
+- Regular security updates
+- Access control measures
+- Data encryption where possible
+
+## 5. User Rights
+
+You have the right to:
+- Request data deletion
+- Access collected personal data
+- Opt-out of data collection (by removing the bot)
+- Report privacy concerns
+
+## 6. Children's Privacy
+
+The bot is not intended for users under 13 years old. We do not knowingly collect data from children under 13.
+
+## 7. Changes to This Policy
+
+We will notify users of significant changes through:
+- Discord announcements
+- Update messages in the bot's status
+- Server notification channels
+
+## 8. Contact Us
+
+For privacy-related inquiries:
+- Discord: [Your Discord Handle]
+- Email: [Your Email]
+
+Last Updated: [Current Date]
